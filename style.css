@@ -237,6 +237,22 @@ img {
     font-weight: 700;
 }
 
+/* Estrellas de valoración */
+.stars {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    margin-bottom: 0.6rem;
+}
+.stars .star {
+    color: #cfcfcf;
+    font-size: 1.05rem;
+    line-height: 1;
+}
+.stars .star.filled {
+    color: #f5c518; /* dorado */
+}
+
 /* Badge de ahorro */
 .save-badge {
     background: #d35400;

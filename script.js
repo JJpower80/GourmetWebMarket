@@ -164,4 +164,18 @@ function actualizarContador() {
     badge.textContent = totalUnidades;
 }
 
+// Renderizar estrellas de valoración usando data-rating
+document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.stars').forEach(function (el) {
+        const rating = parseInt(el.getAttribute('data-rating')) || 0;
+        el.innerHTML = '';
+        for (let i = 1; i <= 5; i++) {
+            const span = document.createElement('span');
+            span.className = 'star' + (i <= rating ? ' filled' : '');
+            span.innerHTML = '\u2605';
+            el.appendChild(span);
+        }
+    });
+});
+
 
