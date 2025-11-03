@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="nav-simple">
+        <div class="container">
+            <a href="index.html" class="nav-link">Inicio</a>
+        </div>
+    </nav>
+
+    <div class="contact-section">
+        <div class="container">
+            <div class="contact-header">
+                <h1>Contacto</h1>
+                <div class="separator"></div>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="info-item">
+                        <i class="icon-location"></i>
+                        <div class="info-text">
+                            <h4>Dirección</h4>
+                            <p>Avenida Washington, 24</p>
+                            <p>Local 3, 29001</p>
+                            <p>Málaga, España</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="icon-phone"></i>
+                        <div class="info-text">
+                            <h4>Teléfono</h4>
+                            <p>+34 951 23 45 67</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="icon-email"></i>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>gwmmalaga@gwm.es</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Envíenos su mensaje</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="nombre" name="nombre" required placeholder="Nombre">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="apellidos" name="apellidos" required placeholder="Apellidos">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder="Email">
+                        </div>
+                        <div class="form-group">
+                            <select id="asunto" name="asunto" required>
+                                <option value="">Seleccione el asunto</option>
+                                <option value="consulta">Consulta general</option>
+                                <option value="pedido">Información de pedido</option>
+                                <option value="sugerencia">Sugerencia</option>
+                                <option value="reclamacion">Reclamación</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="mensaje" name="mensaje" rows="6" required placeholder="Su mensaje"></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-content container">
+            <div class="link">
+                <h3>Desde Gourmet Web Market, agradecemos su confianza</h3>
+                <p>© 2025 Gourmet Web Market GWM. Todos los derechos reservados. JJDev</p>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" class="social-icon">
+                        <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram">
+                    </a>
+                    <a href="https://facebook.com" target="_blank" class="social-icon">
+                        <img src="https://cdn-icons-png.flaticon.com/512/174/174848.png" alt="Facebook">
+                    </a>
+                    <a href="mailto:info@gwm.com" class="social-icon">
+                        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968534.png" alt="Gmail">
+                    </a>
+                </div>
+            </div>    
+        </div>
+    </footer>
+</body>
+</html>
